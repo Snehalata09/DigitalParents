@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120.0"
+    android:viewportHeight="120.0">
+    <!-- Outer Circle Background -->
+    <path
+        android:fillColor="#E8F0FE"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"/>
+    <!-- Shoulders/Clothes (Gown) -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M25,102 C25,82 40,80 60,80 C80,80 95,82 95,102 Z"/>
+    <!-- Tie / Collar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,80 L66,80 L60,92 Z"/>
+    <!-- Neck -->
+    <path
+        android:fillColor="#FCD5B5"
+        android:pathData="M52,70 h16 v12 h-16 Z"/>
+    <!-- Face -->
+    <path
+        android:fillColor="#FFE0BD"
+        android:pathData="M60,40 C73.8,40 80,51.2 80,62 C80,72.8 71,78 60,78 C49,78 40,72.8 40,62 C40,51.2 46.2,40 60,40 Z"/>
+    <!-- Hair -->
+    <path
+        android:fillColor="#2D1500"
+        android:pathData="M40,55 C40,43 50,40 60,40 C70,40 80,43 80,55 C82,55 81,46 76,43 C70,40 50,40 44,43 C39,46 38,55 40,55 Z"/>
+    <!-- Eyes -->
+    <path
+        android:fillColor="#2D1500"
+        android:pathData="M50,58 A2,2 0 1,1 50,57.99 A2,2 0 0,1 50,58 M70,58 A2,2 0 1,1 70,57.99 A2,2 0 0,1 70,58"/>
+    <!-- Smile -->
+    <path
+        android:strokeColor="#2D1500"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M54,68 C56,71 64,71 66,68"/>
+    <!-- Graduation Cap -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M60,20 L25,32 L60,44 L95,32 Z"/>
+    <path
+        android:fillColor="#0A3C8B"
+        android:pathData="M45,37 v8 C45,52 75,52 75,45 v-8"/>
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M80,33 L85,38 v12 C85,52 83,52 83,50 v-10 Z"/>
+</vector>

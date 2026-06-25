@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DigiParents</string>
+
+    <!-- General -->
+    <string name="back">मागे</string>
+    <string name="continue_text">पुढे जा</string>
+    <string name="loading">लोड होत आहे...</string>
+    <string name="rs_symbol">₹</string>
+
+    <!-- Screen 1: Splash Screen -->
+    <string name="splash_tagline">आपल्या पाल्याच्या शिक्षणाशी जोडलेले रहा</string>
+
+    <!-- Screen 2: Language Selection -->
+    <string name="lang_title">तुमची भाषा निवडा</string>
+    <string name="lang_subtitle">पुढे जाण्यासाठी तुमची पसंतीची भाषा निवडा</string>
+    <string name="lang_en">English</string>
+    <string name="lang_mr">मराठी</string>
+
+    <!-- Screen 3: Login Screen -->
+    <string name="login_header">पुन्हा स्वागत आहे</string>
+    <string name="login_parent_id">पालक आयडी / ईमेल</string>
+    <string name="login_password">पासवर्ड</string>
+    <string name="login_forgot_password">पासवर्ड विसरलात?</string>
+    <string name="login_btn">लॉगइन</string>
+    <string name="login_register_prompt">खाते नाही का? नोंदणी करा</string>
+    <string name="login_demo_credentials">डेमो क्रेडेंशियल</string>
+    <string name="login_demo_hint">पालक आयडी: parent123  |  पासवर्ड: 123456</string>
+    <string name="login_error_invalid">अवैध क्रेडेंशियल. parent123 / 123456 वापरून पहा</string>
+
+    <!-- Screen 4: Register Screen -->
+    <string name="register_title">खाते तयार करा</string>
+    <string name="register_parent_name">पालकाचे नाव</string>
+    <string name="register_mobile">मोबाईल क्रमांक</string>
+    <string name="register_email">ईमेल पत्ता</string>
+    <string name="register_student_name">विद्यार्थ्याचे नाव</string>
+    <string name="register_roll_no">विद्यार्थी रोल क्रमांक</string>
+    <string name="register_password">पासवर्ड</string>
+    <string name="register_confirm_password">पासवर्डची खात्री करा</string>
+    <string name="register_btn">नोंदणी करा</string>
+    <string name="register_success">नोंदणी यशस्वी झाली! कृपया लॉगइन करा.</string>
+
+    <!-- Screen 5: Home Dashboard -->
+    <string name="dash_welcome">पालक आपले स्वागत आहे 👋</string>
+    <string name="dash_student_info">विद्यार्थ्याची माहिती:</string>
+    <string name="dash_class">इयत्ता: १० वी अ</string>
+    <string name="dash_roll">रोल क्र: २५</string>
+    <string name="dash_school_name">लिटल फ्लॉवर्स हायस्कूल</string>
+    <string name="dash_academic_year">शैक्षणिक वर्ष: २०२५-२६</string>
+    <string name="dash_announcements">घोषणा व सूचना</string>
+    
+    <!-- Stats Cards -->
+    <string name="stats_attendance">उपस्थिती</string>
+    <string name="stats_attendance_val">९३%</string>
+    <string name="stats_grade">सद्य श्रेणी</string>
+    <string name="stats_grade_val">A+</string>
+    <string name="stats_fees">बाकी शुल्क</string>
+    <string name="stats_fees_val">₹५,०००</string>
+    <string name="stats_homework">गृहपाठ</string>
+    <string name="stats_homework_val">३ प्रलंबित</string>
+
+    <!-- Quick Access / Bottom Nav -->
+    <string name="nav_home">मुख्यपृष्ठ</string>
+    <string name="nav_attendance">उपस्थिती</string>
+    <string name="nav_result">निकाल</string>
+    <string name="nav_fees">शुल्क</string>
+    <string name="nav_homework">गृहपाठ</string>
+    <string name="nav_notifications">सूचना</string>
+    <string name="nav_profile">प्रोफाइल</string>
+
+    <!-- Screen 6: Attendance Screen -->
+    <string name="att_summary">उपस्थिती सारांश</string>
+    <string name="att_total_days">एकूण शालेय दिवस</string>
+    <string name="att_present_days">उपस्थित दिवस</string>
+    <string name="att_absent_days">अनुपस्थित दिवस</string>
+    <string name="att_percentage">उपस्थिती टक्केवारी</string>
+    <string name="att_monthly_analytics">मासिक उपस्थिती विश्लेषण</string>
+    <string name="month_jan">जानेवारी</string>
+    <string name="month_feb">फेब्रुवारी</string>
+    <string name="month_mar">मार्च</string>
+    <string name="month_apr">एप्रिल</string>
+
+    <!-- Screen 7: Result Screen -->
+    <string name="res_student_info">विद्यार्थ्याची माहिती</string>
+    <string name="res_academic_perf">शैक्षणिक कामगिरी</string>
+    <string name="res_summary">निकाल सारांश</string>
+    <string name="res_total_marks">एकूण गुण</string>
+    <string name="res_percentage">टक्केवारी</string>
+    <string name="res_grade">श्रेणी</string>
+    
+    <!-- Subjects -->
+    <string name="sub_english">इंग्रजी</string>
+    <string name="sub_maths">गणित</string>
+    <string name="sub_science">विज्ञान</string>
+    <string name="sub_social_science">सामाजिक शास्त्र</string>
+    <string name="sub_computer">संगणक</string>
+
+    <!-- Screen 8: Fees Screen -->
+    <string name="fee_summary">शुल्क सारांश</string>
+    <string name="fee_total">एकूण शुल्क</string>
+    <string name="fee_paid">भरलेले</string>
+    <string name="fee_pending">बाकी</string>
+    <string name="fee_history">शुल्क इतिहास</string>
+    
+    <string name="status_paid">भरलेले</string>
+    <string name="status_pending">बाकी</string>
+    <string name="status_upcoming">आगामी</string>
+    
+    <string name="fee_jan">जानेवारी शुल्क</string>
+    <string name="fee_feb">फेब्रुवारी शुल्क</string>
+    <string name="fee_mar">मार्च शुल्क</string>
+    <string name="fee_apr">एप्रिल शुल्क</string>
+    <string name="fee_may">मे शुल्क</string>
+
+    <!-- Screen 9: Homework Screen -->
+    <string name="hw_due">अंतिम तारीख: %s</string>
+    <string name="hw_pending">प्रलंबित</string>
+    <string name="hw_completed">पूर्ण</string>
+    <string name="hw_math_title">गणित - स्वाध्याय ५.१</string>
+    <string name="hw_math_desc">पाठ्यपुस्तकातील प्रश्न १ ते १० सोडवा.</string>
+    <string name="hw_sci_title">विज्ञान - पचन संस्था</string>
+    <string name="hw_sci_desc">वहीत मानवी पचन संस्थेची आकृती काढून नावे द्या.</string>
+    <string name="hw_eng_title">इंग्रजी - पर्यावरण निबंध</string>
+    <string name="hw_eng_desc">पर्यावरण संवर्धन आणि हवामान बदल यावर ५०० शब्दांचा निबंध लिहा.</string>
+
+    <!-- Screen 10: Notifications Screen -->
+    <string name="notif_timeline">सूचनांचा इतिहास</string>
+    <string name="notif_new_hw_title">📚 नवीन गृहपाठ सोपवला</string>
+    <string name="notif_new_hw_desc">शिक्षकांनी गणित - स्वाध्याय ५.१ गृहपाठ दिला आहे.</string>
+    <string name="notif_fee_title">💰 शुल्क देय स्मरणपत्र</string>
+    <string name="notif_fee_desc">शैक्षणिक सत्राची ₹५,००० बाकी शुल्क भरणे आवश्यक आहे.</string>
+    <string name="notif_result_title">🎓 निकाल जाहीर</string>
+    <string name="notif_result_desc">घटक चाचणी २ चे निकाल घोषित झाले आहेत. राहुल शर्माला A+ श्रेणी मिळाली आहे.</string>
+    <string name="notif_holiday_title">🏫 शालेय सुट्टीची नोटीस</string>
+    <string name="notif_holiday_desc">सार्वजनिक सुट्टीमुळे १ जुलै रोजी शाळा बंद राहील.</string>
+
+    <!-- Screen 11: Profile Screen -->
+    <string name="prof_parent_name">पालकाचे नाव</string>
+    <string name="prof_parent_val">अमित शर्मा</string>
+    <string name="prof_student_name">विद्यार्थ्याचे नाव</string>
+    <string name="prof_mobile">मोबाईल क्रमांक</string>
+    <string name="prof_mobile_val">+९१ ९८७६५ ४३२१०</string>
+    <string name="prof_email">ईमेल पत्ता</string>
+    <string name="prof_email_val">amit.sharma@example.com</string>
+    
+    <string name="btn_edit_profile">प्रोफाइल संपादित करा</string>
+    <string name="btn_change_language">भाषा बदला (English)</string>
+    <string name="btn_logout">लॉगआउट</string>
+    <string name="theme_toggle">डार्क मोड</string>
+</resources>
